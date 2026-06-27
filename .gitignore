@@ -1,0 +1,23 @@
+# Binary
+qq-custom-face-unpacker.exe
+*.exe
+
+# Test files (large)
+*.db
+*.eif
+
+# Temp directories
+test-output/
+test-output-db/
+test-output-eif-7z/
+test-output-eif-7z_temp/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
